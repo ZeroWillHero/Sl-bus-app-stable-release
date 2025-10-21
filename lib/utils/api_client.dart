@@ -28,5 +28,4 @@ class ValidationError extends ServerError {
 class ApiClient {
   final String baseUrl;
   ApiClient(this.baseUrl);
-
 }
